@@ -11,3 +11,5 @@ env/
 # tox testrunner support
 .tox/
 gspread.egg-info/
+config.bat
+node_modules
